@@ -1,0 +1,19 @@
+## Interface: 16001
+## AllowLoadGameType: standard, camelot
+## Title: |cFF33D1FFEz|rSequencer
+## Notes: Visual one-button rotation & macro sequencer for WoW: Forever. Drag sequences onto any action bar slot or bind dedicated EzSequencer buttons.
+## Author: Eztatic
+## Version: 0.1.0
+## X-License: MIT
+## SavedVariables: EzSequencerDB
+## SavedVariablesPerCharacter: EzSequencerCharDB
+## IconTexture: Interface\Icons\INV_Misc_Gear_01
+## AddonCompartmentFunc: EzSequencer_OnCompartmentClick
+## Category: Combat
+
+Core.lua
+Codec.lua
+Engine.lua
+Bars.lua
+Picker.lua
+UI.lua

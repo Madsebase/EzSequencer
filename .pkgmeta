@@ -1,0 +1,13 @@
+package-as: EzSequencer
+
+move-folders:
+  EzSequencer/EzSequencer: EzSequencer
+
+ignore:
+  - .github
+  - .gitignore
+  - .luarc.json
+  - assets
+  - dist
+  - tests
+  - README.md

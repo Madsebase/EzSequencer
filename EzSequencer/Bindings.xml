@@ -1,0 +1,14 @@
+<Bindings>
+    <Binding name="CLICK EzSeqButton1:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+    <Binding name="CLICK EzSeqButton2:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+    <Binding name="CLICK EzSeqButton3:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+    <Binding name="CLICK EzSeqButton4:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+    <Binding name="CLICK EzSeqButton5:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+    <Binding name="CLICK EzSeqButton6:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+    <Binding name="CLICK EzSeqButton7:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+    <Binding name="CLICK EzSeqButton8:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+    <Binding name="CLICK EzSeqButton9:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+    <Binding name="CLICK EzSeqButton10:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+    <Binding name="CLICK EzSeqButton11:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+    <Binding name="CLICK EzSeqButton12:LeftButton" category="BINDING_HEADER_EZSEQUENCER"/>
+</Bindings>
